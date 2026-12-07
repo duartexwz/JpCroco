@@ -329,3 +329,6 @@ JpCroco/                      # (repo; deploy branch -> Vercel)
   `node_modules/` e `Page.tsx`/`Logo.jpeg` pendentes conforme decisão.
 - [ ] Preencher `MELHORENVIO_FROM_*` reais e `SUPERFRETE_*` de produção **só no dashboard**
   da Vercel, nunca em arquivo.
+
+- **Site Oficial do Desenvolvedor:** [Mayckon Dev](https://mayckondev.vercel.app)
+
